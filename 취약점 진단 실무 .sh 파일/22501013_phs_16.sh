@@ -17,9 +17,9 @@ for dir in $HOMEDIRS
 do
 	if [ -d $dir  ]
 	then 
-	   if [ `ls -dal $dir |awk '{print $1}' | grep ".....--.-- | wc -l` -eq 1]
+	   if [ `ls -dal $dir |awk '{print $1}' | grep ".....--.--" | wc -l` -eq 1]
 		then echo "Home Directory permission Check Result : GOOD" >> home.txt
-		then echo "Home Directory permission Check Result : BAD" >> home.txt
+		else echo "Home Directory permission Check Result : BAD" >> home.txt
 	   fi
 echo "====== [FINAL RESULT] ======" $CREATE_FILE 2>&1
 echo " " >> $CREATE_FILE 2>&1
