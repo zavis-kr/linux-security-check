@@ -1,0 +1,21 @@
+
+===== 16.home directory permission check START =====
+ 
+dr-xr-xr-x. 18 root root 235  8월 28 02:17 /
+drwx------. 15 parkhyeseong parkhyeseong 4096 11월  2 10:57 /home/parkhyeseong
+dr-xr-x---. 8 root root 4096 11월 13 11:55 /root
+drwxrwx---. 2 pesign pesign 40 11월  6 10:35 /run/pesign
+drwxr-xr-x. 2 root root 6  6월 25  2024 /usr/games
+drwx--x--x. 2 root root 6  8월 22 00:03 /usr/share/empty.sshd
+drwxr-xr-x. 2 root root 6  6월 25  2024 /var/adm
+drwxr-xr-x. 2 root root 6  6월 25  2024 /var/ftp
+drwxr-x---. 2 chrony chrony 19 11월  7 16:20 /var/lib/chrony
+drwxr-xr-x. 4 colord colord 67  8월 28 02:23 /var/lib/colord
+drwxr-xr-x. 2 root dnsmasq 6  6월  5 23:51 /var/lib/dnsmasq
+drwxrwx--T. 5 gdm gdm 49  8월 28 02:44 /var/lib/gdm
+drwxr-xr-x. 2 geoclue geoclue 6  8월  4 22:23 /var/lib/geoclue
+drwx------. 2 setroubleshoot setroubleshoot 6  7월  9  2025 /var/lib/setroubleshoot
+drwxr-xr-x. 2 avahi avahi 80 11월  6 10:35 /var/run/avahi-daemon
+drwxr-xr-x. 2 root root 6  6월 25  2024 /var/spool/lpd
+drwxrwxr-x. 2 root mail 26  8월 28 02:25 /var/spool/mail
+ 

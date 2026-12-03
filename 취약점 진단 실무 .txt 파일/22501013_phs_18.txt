@@ -1,0 +1,4 @@
+
+====== [18.PATH Conf check START] ======
+ 
+Path Conf check Result : GOOD

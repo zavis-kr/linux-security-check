@@ -1,0 +1,16 @@
+
+===== [17. home directory configuration check START] =====
+ 
+-rw-r--r--. 1 parkhyeseong parkhyeseong 141  2월 16  2024 /home/parkhyeseong/.bash_profile
+-rw-r--r--. 1 parkhyeseong parkhyeseong 492  2월 16  2024 /home/parkhyeseong/.bashrc
+-rw-------. 1 parkhyeseong parkhyeseong 807  8월 31 09:37 /home/parkhyeseong/.bash_history
+-rw-r--r--. 1 root root 100  5월 27  2025 /root/.cshrc
+-rw-r--r--. 1 root root 141  5월 27  2025 /root/.bash_profile
+-rw-r--r--. 1 root root 429  5월 27  2025 /root/.bashrc
+-rw-------. 1 root root 1414 12월  2 18:49 /root/.bash_history
+ 
+===== [FINAL RESULT] =====
+ 
+Home Configuration Check Result : GOOD
+ 
+===== [FINAL END] =====

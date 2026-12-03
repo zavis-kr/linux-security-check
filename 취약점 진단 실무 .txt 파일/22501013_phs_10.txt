@@ -1,0 +1,15 @@
+
+=====10.SetUID, SetGID Check Start=====
+
+-rwsr-xr-x. 1 root root 70168  5월 15  2026 /usr/bin/newgrp
+----------[Result]----------
+SetUID Check Rusult : GOOD
+----------[END}----------
+-rwsr-xr-x. 1 root root 68664  7월 20 21:48 /sbin/unix_chkpwd
+----------[Result]----------
+SetUID Check Rusult : GOOD
+----------[END}----------
+-rwsr-xr-x. 1 root root 68872  9월 22  2025 /usr/bin/at
+----------[Result]----------
+SetUID Check Rusult : GOOD
+----------[END}----------

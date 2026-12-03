@@ -1,0 +1,6 @@
+
+====== 15. issue permission check START ======
+-rw-r--r--. 1 root root 23  6월  6 01:05 /etc/issue
+====== [Result] ======
+issue permission Check Result : GOOD
+====== [issue permission check END] ======

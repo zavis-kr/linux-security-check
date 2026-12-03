@@ -1,0 +1,9 @@
+
+====== [Session Time Out check START] ======
+ 
+====[FINAL RESULT] ====
+ 
+Session Time Out Check Result : BAD
+ 
+====[FINAL END]===
+ 
