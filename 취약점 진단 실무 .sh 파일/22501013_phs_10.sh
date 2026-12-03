@@ -14,7 +14,7 @@ do
 		 ls -alL $chck_file |awk '{print $1}' | grep -i 's' >> set.txt
 		 ls -alL $check_file >> $CREATE_FILE
 echo "----------[Result]----------" >> $CREATE_FILE 2>&1
-if [ `cat set.txt | awk '{print $1}' | grep -i 's' | wc -l` -gt 0]
+if [ `cat set.txt | awk '{print $1}' | grep -i 's' | wc -l` -gt 0 ]
 	then 
 	    echo "SetUID Check Result : BAD" >> $CREATE_FILE 2>&1
 	else
